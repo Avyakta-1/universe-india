@@ -3,6 +3,7 @@
   <img src="https://img.shields.io/badge/Vite-7-646CFF?style=flat&logo=vite&logoColor=white" alt="Vite 7">
   <img src="https://img.shields.io/badge/PWA-Ready-5A0FC8?style=flat" alt="PWA">
   <img src="https://img.shields.io/badge/License-MIT-green?style=flat" alt="MIT">
+  <a href="https://github.com/Avyakta-1/universe-india/actions"><img src="https://img.shields.io/github/actions/workflow/status/Avyakta-1/universe-india/ci.yml?branch=main&style=flat&label=CI" alt="CI"></a>
 </p>
 
 # UniVerse India
@@ -53,7 +54,7 @@ Find your university. Compare 35+ Indian institutions — IITs, NITs, IIITs — 
 ## Setup
 
 ```bash
-git clone https://github.com/Kumar-Gaurav-1/universe-india.git
+git clone https://github.com/Avyakta-1/universe-india.git
 cd universe-india
 npm install
 npm run dev    # → http://localhost:5173
